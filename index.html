@@ -16,6 +16,45 @@
     />
     <script type="module" crossorigin src="./assets/index-BGiy7Bw2.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DwZpQ7tL.css">
+    <style>
+      /* Orra phone category rail (below hero, phone only): small rounded
+         tiles 90x113 radius 14 gap 10, sideways scroll-snap, next tile peeks.
+         Desktop layout untouched. */
+      @media (max-width: 767px) {
+        #categories { overflow: hidden; }
+        #categories > div { padding: 28px 16px 32px !important; }
+        #categories > div > div:first-child {
+          flex-direction: column; align-items: center; text-align: center;
+          gap: 4px; padding-bottom: 16px;
+        }
+        #categories h2 { font-size: 19px !important; }
+        #categories > div > div:first-child p:last-child {
+          font-size: 12px !important; max-width: 300px;
+        }
+        #categories div[class*="space-y"] {
+          display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
+          scroll-snap-type: x mandatory; scroll-padding: 0 16px; -webkit-overflow-scrolling: touch;
+          scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 8px;
+        }
+        #categories div[class*="space-y"]::-webkit-scrollbar { display: none; }
+        #categories .grid {
+          display: flex; gap: 10px; flex: none; margin: 0 !important;
+        }
+        #categories .grid > button {
+          flex: 0 0 90px; width: 90px; height: 113px; aspect-ratio: auto;
+          border-radius: 14px; scroll-snap-align: start;
+        }
+        #categories .grid > button > div:last-child {
+          left: 8px; right: 8px; bottom: 8px;
+        }
+        #categories .grid > button > div:last-child > span:first-child {
+          font-size: 12px !important; line-height: 1.15;
+        }
+        #categories .grid > button > div:last-child > span:last-child {
+          display: none;
+        }
+      }
+    </style>
   </head>
   <body class="bg-[#FFFFFF] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#F7F5F2]">
     <div id="root"></div>
