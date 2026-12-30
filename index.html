@@ -18,9 +18,10 @@
     <link rel="stylesheet" crossorigin href="./assets/index-DwZpQ7tL.css">
     
   <style>
-/* V6 Orra update: categories above hero, heading lines removed, Orra name style; 5-picture sideways hero */
+/* V6 Orra update: categories above hero PHONE ONLY, desktop original below hero; heading lines removed; 5-picture sideways hero */
 #categories{background:#fff!important;border-bottom:0!important}
-#categories>div{padding:92px 16px 10px!important;max-width:1400px}
+#categories>div{padding:28px 16px 10px!important;max-width:1400px}
+@media(max-width:767px){#categories>div{padding:92px 16px 10px!important}}
 #categories>div>div:first-child{display:none!important}
 #categories div[class*="space-y"]{display:flex!important;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px}
 #categories div[class*="space-y"]::-webkit-scrollbar{display:none}
@@ -52,7 +53,7 @@ function build(){
  var cat=document.getElementById("categories");
  var hero=document.querySelector('section[aria-label="PARAS NX campaign hero"]');
  if(!cat||!hero||document.getElementById("paras-orra-hero"))return !!document.getElementById("paras-orra-hero");
- hero.parentNode.insertBefore(cat,hero);var hd=document.querySelector("header");if(hd){hd.style.background="#fff";hd.style.color="#141414";hd.querySelectorAll("*").forEach(function(e){e.style.color="#141414"});}
+ var hd=document.querySelector("header");
  var sec=document.createElement("section");sec.id="paras-orra-hero";sec.setAttribute("aria-label","PARAS NX hero");
  var track=document.createElement("div");track.className="track";
  titles.forEach(function(t,i){
@@ -67,6 +68,18 @@ function build(){
  [["prev","\u2039"],["next","\u203a"]].forEach(function(a){var b=document.createElement("button");b.className="arrow "+a[0];b.textContent=a[1];b.onclick=function(){go(idx+(a[0]==="next"?1:-1))};sec.appendChild(b);});
  hero.parentNode.insertBefore(sec,hero);
  hero.style.display="none";
+ var mq=window.matchMedia("(max-width:767px)");
+ function place(){
+   if(mq.matches){ /* phone: categories above hero, white header */
+     sec.parentNode.insertBefore(cat,sec);
+     if(hd){hd.style.background="#fff";hd.style.color="#141414";hd.querySelectorAll("*").forEach(function(e){e.style.color="#141414"});}
+   }else{ /* desktop: original order, hero first, categories below, header untouched */
+     sec.parentNode.insertBefore(cat,sec.nextSibling);
+     if(hd){hd.style.background="";hd.style.color="";hd.querySelectorAll("*").forEach(function(e){e.style.color=""});}
+   }
+ }
+ place();
+ if(mq.addEventListener)mq.addEventListener("change",place);else if(mq.addListener)mq.addListener(place);
  var idx=0,timer;
  function go(n){idx=(n+titles.length)%titles.length;track.style.transform="translateX(-"+(idx*100)+"%)";
    dots.querySelectorAll("button").forEach(function(d,i){d.className=i===idx?"on":""});restart();}
