@@ -16,47 +16,68 @@
     />
     <script type="module" crossorigin src="./assets/index-BGiy7Bw2.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DwZpQ7tL.css">
-    <style>
-      /* Orra phone category rail (below hero, phone only): small rounded
-         tiles 90x113 radius 14 gap 10, sideways scroll-snap, next tile peeks.
-         Desktop layout untouched. */
-      @media (max-width: 767px) {
-        #categories { overflow: hidden; }
-        #categories > div { padding: 28px 16px 32px !important; }
-        #categories > div > div:first-child {
-          flex-direction: column; align-items: center; text-align: center;
-          gap: 4px; padding-bottom: 16px;
-        }
-        #categories h2 { font-size: 19px !important; }
-        #categories > div > div:first-child p:last-child {
-          font-size: 12px !important; max-width: 300px;
-        }
-        #categories div[class*="space-y"] {
-          display: flex; gap: 10px; overflow-x: auto; overflow-y: hidden;
-          scroll-snap-type: x mandatory; scroll-padding: 0 16px; -webkit-overflow-scrolling: touch;
-          scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 8px;
-        }
-        #categories div[class*="space-y"]::-webkit-scrollbar { display: none; }
-        #categories .grid {
-          display: flex; gap: 10px; flex: none; margin: 0 !important;
-        }
-        #categories .grid > button {
-          flex: 0 0 90px; width: 90px; height: 113px; aspect-ratio: auto;
-          border-radius: 14px; scroll-snap-align: start;
-        }
-        #categories .grid > button > div:last-child {
-          left: 8px; right: 8px; bottom: 8px;
-        }
-        #categories .grid > button > div:last-child > span:first-child {
-          font-size: 12px !important; line-height: 1.15;
-        }
-        #categories .grid > button > div:last-child > span:last-child {
-          display: none;
-        }
-      }
-    </style>
-  </head>
+    
+  <style>
+/* V6 Orra update: categories above hero, heading lines removed, Orra name style; 5-picture sideways hero */
+#categories{background:#fff!important;border-bottom:0!important}
+#categories>div{padding:14px 16px 10px!important;max-width:1400px}
+#categories>div>div:first-child{display:none!important}
+#categories div[class*="space-y"]{display:flex!important;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px}
+#categories div[class*="space-y"]::-webkit-scrollbar{display:none}
+#categories .grid{display:flex!important;gap:10px;flex:none;margin:0!important}
+#categories .grid>button{flex:0 0 90px;width:90px;height:auto;aspect-ratio:auto!important;background:transparent!important;overflow:visible!important;border-radius:0!important;display:flex;flex-direction:column;scroll-snap-align:start;text-align:center!important}
+#categories .grid>button img{width:90px;height:113px;object-fit:cover;border-radius:14px;display:block}
+#categories .grid>button>div[aria-hidden]{display:none!important}
+#categories .grid>button>div:last-child{position:static!important;margin-top:6px;color:#141414!important;text-align:center}
+#categories .grid>button>div:last-child>span:first-child{font-size:12px!important;line-height:1.2;font-family:inherit}
+#categories .grid>button>div:last-child>span:last-child{display:none!important}
+@media(min-width:768px){#categories .grid>button{flex-basis:110px;width:110px}#categories .grid>button img{width:110px;height:138px}#categories div[class*="space-y"]{justify-content:center}}
+#paras-orra-hero{position:relative;overflow:hidden;background:#0B0B0B;width:100%}
+#paras-orra-hero .track{display:flex;transition:transform .65s cubic-bezier(.22,1,.36,1)}
+#paras-orra-hero .slide{flex:0 0 100%;width:100%}
+#paras-orra-hero picture,#paras-orra-hero img{display:block;width:100%;height:auto}
+#paras-orra-hero .dots{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:7px;justify-content:center;z-index:3}
+#paras-orra-hero .dots button{width:8px;height:8px;border-radius:50%;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer}
+#paras-orra-hero .dots button.on{background:#fff;width:22px;border-radius:99px}
+#paras-orra-hero .arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.85);cursor:pointer;font-size:18px}
+#paras-orra-hero .prev{left:12px}#paras-orra-hero .next{right:12px}
+@media(max-width:767px){#paras-orra-hero .arrow{display:none}}
+</style></head>
   <body class="bg-[#FFFFFF] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#F7F5F2]">
     <div id="root"></div>
-  </body>
+  <script>
+(function(){
+var titles=["Temple Harams","Jadau Chokers","Kemp Bangles","Vaddanams","Jhumkas"];
+function build(){
+ var cat=document.getElementById("categories");
+ var hero=document.querySelector('section[aria-label="PARAS NX campaign hero"]');
+ if(!cat||!hero||document.getElementById("paras-orra-hero"))return !!document.getElementById("paras-orra-hero");
+ hero.parentNode.insertBefore(cat,hero);
+ var sec=document.createElement("section");sec.id="paras-orra-hero";sec.setAttribute("aria-label","PARAS NX hero");
+ var track=document.createElement("div");track.className="track";
+ titles.forEach(function(t,i){
+   var s=document.createElement("div");s.className="slide";
+   s.innerHTML='<picture><source media="(max-width:767px)" srcset="./hero/hero-'+(i+1)+'-phone.jpg"><img src="./hero/hero-'+(i+1)+'-desktop.jpg" alt="PARAS NX '+t+'"></picture>';
+   track.appendChild(s);
+ });
+ sec.appendChild(track);
+ var dots=document.createElement("div");dots.className="dots";
+ titles.forEach(function(t,i){var b=document.createElement("button");b.setAttribute("aria-label","Hero "+(i+1)+" "+t);b.onclick=function(){go(i)};dots.appendChild(b);});
+ sec.appendChild(dots);
+ [["prev","\u2039"],["next","\u203a"]].forEach(function(a){var b=document.createElement("button");b.className="arrow "+a[0];b.textContent=a[1];b.onclick=function(){go(idx+(a[0]==="next"?1:-1))};sec.appendChild(b);});
+ hero.parentNode.insertBefore(sec,hero);
+ hero.style.display="none";
+ var idx=0,timer;
+ function go(n){idx=(n+titles.length)%titles.length;track.style.transform="translateX(-"+(idx*100)+"%)";
+   dots.querySelectorAll("button").forEach(function(d,i){d.className=i===idx?"on":""});restart();}
+ function restart(){clearInterval(timer);timer=setInterval(function(){go(idx+1)},4200);}
+ var sx=null;
+ sec.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});
+ sec.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(idx+(dx<0?1:-1));sx=null;},{passive:true});
+ go(0);
+ return true;
+}
+var n=0,iv=setInterval(function(){if(build()||++n>60)clearInterval(iv)},250);
+})();
+</script></body>
 </html>
