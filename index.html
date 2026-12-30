@@ -45,26 +45,44 @@
 @media(max-width:767px){#paras-orra-hero .arrow{display:none}}
 </style>
 <style>
-/* NOOR-NAV-ORRA-HERO-2026-12-30: Noor Maison floating dark pill nav copied, hero cropped to Orra size (desktop 1920x700, phone 768x890) */
+/* ORRA-NAV-2026-12-30: Orra two-row navbar replaces Noor pill; hero Orra crop kept (desktop 1920x700, phone 768x890) */
 header{display:none!important}
-#paras-noor-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:999;width:min(1240px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:18px;background:rgba(15,14,12,.94);border:1px solid rgba(242,239,233,.13);border-radius:999px;padding:6px 9px 6px 24px;box-shadow:0 18px 50px rgba(0,0,0,.28);font-family:'Plus Jakarta Sans',sans-serif}
-#paras-noor-nav .nb-brand{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;letter-spacing:.18em;color:#F2EFE9;text-decoration:none;white-space:nowrap}
-#paras-noor-nav .nb-links{display:flex;gap:30px}
-#paras-noor-nav .nb-links a{font-size:13px;font-weight:500;letter-spacing:.03em;color:rgba(242,239,233,.72);text-decoration:none;transition:color .3s}
-#paras-noor-nav .nb-links a:hover{color:#fff}
-#paras-noor-nav .nb-right{display:flex;align-items:center;gap:9px;flex-shrink:0}
-#paras-noor-nav .nb-search{width:39px;height:39px;border-radius:50%;border:1px solid rgba(242,239,233,.2);background:rgba(242,239,233,.07);color:#F2EFE9;display:flex;align-items:center;justify-content:center;text-decoration:none}
-#paras-noor-nav .nb-cta{background:#F2EFE9;color:#12110f;border-radius:999px;padding:11px 19px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
-@media(max-width:900px){#paras-noor-nav .nb-links{display:none}}
-@media(max-width:760px){#paras-noor-nav{top:10px;padding:6px 7px 6px 17px;gap:10px}#paras-noor-nav .nb-brand{font-size:15px;letter-spacing:.12em}#paras-noor-nav .nb-cta{padding:9px 14px;font-size:11.5px}#paras-noor-nav .nb-search{width:34px;height:34px}}
+#paras-orra-nav{position:sticky;top:0;z-index:999;background:#fff;font-family:'Plus Jakarta Sans',sans-serif;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+#paras-orra-nav .on-top{display:flex;align-items:center;gap:36px;padding:14px 48px}
+#paras-orra-nav .on-burger{display:none;background:none;border:0;padding:4px;cursor:pointer;color:#141414}
+#paras-orra-nav .on-brand{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:600;letter-spacing:.22em;color:#141414;text-decoration:none;white-space:nowrap;line-height:1}
+#paras-orra-nav .on-search{flex:1;max-width:680px;margin:0 auto;height:52px;border:1px solid #C9C9C9;border-radius:8px;display:flex;align-items:center;padding:0 18px;gap:10px;background:#fff}
+#paras-orra-nav .on-search input{flex:1;border:0;outline:0;font:400 15px 'Plus Jakarta Sans',sans-serif;color:#141414;background:transparent;min-width:0}
+#paras-orra-nav .on-search button{background:none;border:0;padding:2px;cursor:pointer;color:#555;display:flex}
+#paras-orra-nav .on-icons{display:flex;align-items:center;gap:30px;flex-shrink:0}
+#paras-orra-nav .on-icons a{color:#222;text-decoration:none;display:flex;align-items:center;gap:7px}
+#paras-orra-nav .on-stores{font-size:13px;font-weight:500;letter-spacing:.08em}
+#paras-orra-nav .on-row2{background:#F7E7D3;display:flex;justify-content:center;gap:54px;padding:15px 24px;flex-wrap:wrap}
+#paras-orra-nav .on-row2 a{font-size:13.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#222;text-decoration:none;white-space:nowrap}
+#paras-orra-nav .on-row2 a:hover{color:#4A1020}
+#paras-orra-nav .on-row2 .chev{font-size:10px;margin-left:5px}
 #paras-orra-hero .slide{height:min(700px,36.46vw)}
 #paras-orra-hero picture,#paras-orra-hero img{width:100%;height:100%}
 #paras-orra-hero img{object-fit:cover;object-position:center 16%}
-@media(max-width:767px){#paras-orra-hero .slide{height:115.9vw;max-height:890px}#paras-orra-hero img{object-position:center 30%}#paras-cat-rail{padding-top:78px!important}}
+@media(max-width:1100px){#paras-orra-nav .on-row2{gap:30px}#paras-orra-nav .on-top{padding:12px 24px;gap:20px}}
+@media(max-width:767px){
+#paras-orra-hero .slide{height:115.9vw;max-height:890px}
+#paras-orra-hero img{object-position:center 30%}
+#categories>div{padding:14px 16px 10px!important}
+#paras-cat-rail{padding-top:14px!important}
+#paras-orra-nav .on-top{flex-wrap:wrap;padding:10px 16px 12px;gap:10px 14px}
+#paras-orra-nav .on-burger{display:flex}
+#paras-orra-nav .on-brand{font-size:22px;letter-spacing:.18em;margin-right:auto}
+#paras-orra-nav .on-icons{gap:18px}
+#paras-orra-nav .on-account{display:none!important}
+#paras-orra-nav .on-stores{font-size:11px}
+#paras-orra-nav .on-search{order:3;flex-basis:100%;max-width:none;height:42px;border-radius:8px}
+#paras-orra-nav .on-row2{display:none}
+}
 </style>
 </head>
   <body class="bg-[#FFFFFF] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#F7F5F2]">
-    <nav id="paras-noor-nav" aria-label="Main"><a class="nb-brand" href="#">PARAS NX</a><div class="nb-links"><a href="#categories">Categories</a><a href="#bridal">Bridal Sets</a><a href="#collection">Collection</a><a href="#arrivals">New Arrivals</a><a href="#concierge">Visit Store</a></div><div class="nb-right"><a class="nb-search" href="#collection" aria-label="Search collection"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><a class="nb-cta" href="https://wa.me/919515232063" target="_blank" rel="noopener">Enquire</a></div></nav><div id="root"></div>
+    <nav id="paras-orra-nav" aria-label="Main"><div class="on-top"><button class="on-burger" aria-label="Menu" onclick="document.getElementById('categories').scrollIntoView({behavior:'smooth'})"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="on-brand" href="#">PARAS NX</a><form class="on-search" onsubmit="event.preventDefault();document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><input type="search" placeholder="Search harams, chokers, bangles" aria-label="Search jewellery"><button type="submit" aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></form><div class="on-icons"><a href="#concierge"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span class="on-stores">STORES</span></a><a class="on-account" href="#concierge" aria-label="Account"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4"/></svg></a><a href="#collection" aria-label="Wishlist"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6A4.6 4.6 0 0 1 12 6.7a4.6 4.6 0 0 1 8.5 2.9c0 3.7-3.5 6.9-8.5 10.9z"/></svg></a><a href="#collection" aria-label="Bag"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg></a></div></div><div class="on-row2"><a href="#bridal">Bridal Sets<span class="chev">&#8964;</span></a><a href="#categories">Necklaces &amp; Harams<span class="chev">&#8964;</span></a><a href="#categories">Earrings &amp; Jhumkas<span class="chev">&#8964;</span></a><a href="#categories">Bangles<span class="chev">&#8964;</span></a><a href="#categories">Vaddanam<span class="chev">&#8964;</span></a><a href="#categories">Mangalsutra<span class="chev">&#8964;</span></a><a href="#concierge">Visit Store</a></div></nav><div id="root"></div>
   <script>
 (function(){
 var titles=["Temple Harams","Jadau Chokers","Kemp Bangles","Vaddanams","Jhumkas"];
