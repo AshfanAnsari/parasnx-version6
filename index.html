@@ -92,28 +92,6 @@ function build(){
 }
 var n=0,iv=setInterval(function(){if(build()||++n>60)clearInterval(iv)},250);
 })();
-</script><style>
-/* V6 desktop bento Orra style (2 wide + 4 small, name+Explore overlay), phone rail above hero preserved */
-#paras-cat-rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 16px 8px;background:#fff}
-#paras-cat-rail::-webkit-scrollbar{display:none}
-.pcat{flex:0 0 90px;scroll-snap-align:start;text-align:center;text-decoration:none;color:#141414}
-.pcat img{width:90px;height:113px;object-fit:cover;border-radius:14px;display:block}
-.pcat span{display:block;font-size:12px;line-height:1.25;margin-top:6px;font-family:sans-serif}
-@media(min-width:768px){
-#categories>#paras-cat-rail{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;overflow:visible;padding:50px 40px!important;max-width:1600px;margin:0 auto;box-sizing:border-box}
-.pcat{position:relative;display:block;border-radius:20px;overflow:hidden;text-align:left;grid-column:span 3;aspect-ratio:415/355;background:#111}
-.pcat:nth-child(1),.pcat:nth-child(2),.pcat:nth-child(7),.pcat:nth-child(8){grid-column:span 6;aspect-ratio:850/415}
-.pcat img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:20px;transition:transform .35s ease}
-.pcat:hover img{transform:scale(1.04)}
-.pcat::before{content:"";position:absolute;inset:0;z-index:1;border-radius:20px;background:linear-gradient(to top,rgba(0,0,0,.58) 0%,rgba(0,0,0,.18) 42%,transparent 62%)}
-.pcat span{position:absolute;z-index:2;left:32px;bottom:50px;margin:0;color:#fff;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;line-height:1.1;text-shadow:0 1px 12px rgba(0,0,0,.45)}
-.pcat::after{content:"EXPLORE \203A";position:absolute;z-index:2;left:32px;bottom:24px;color:#fff;font-family:sans-serif;font-size:13px;letter-spacing:.14em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-}
-@media(min-width:768px) and (max-width:1100px){
-#paras-cat-rail{gap:14px;padding:34px 20px!important}
-.pcat span{left:20px;bottom:42px;font-size:19px}
-.pcat::after{left:20px;bottom:18px;font-size:11px}
-}
-</style>
+</script><style>#paras-cat-rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 16px 8px;background:#fff}#paras-cat-rail::-webkit-scrollbar{display:none}.pcat{flex:0 0 90px;scroll-snap-align:start;text-align:center;text-decoration:none;color:#141414}.pcat img{width:90px;height:113px;object-fit:cover;border-radius:14px;display:block}.pcat span{display:block;font-size:12px;line-height:1.25;margin-top:6px;font-family:sans-serif}@media(min-width:768px){.pcat{flex-basis:110px}.pcat img{width:110px;height:138px}#paras-cat-rail{justify-content:flex-start;padding-left:40px}}</style>
 <script>(function(){function build(){var cat=document.getElementById("categories");if(!cat)return false;if(document.getElementById("paras-cat-rail"))return true;cat.innerHTML='<div id="paras-cat-rail"><a class="pcat" href="#categories"><img src="./categories/cat-chokers.jpg" alt="Chokers"><span>Chokers</span></a><a class="pcat" href="#categories"><img src="./categories/cat-short-necklaces.jpg" alt="Short Necklaces"><span>Short Necklaces</span></a><a class="pcat" href="#categories"><img src="./categories/cat-medium-harams.jpg" alt="Medium Harams"><span>Medium Harams</span></a><a class="pcat" href="#categories"><img src="./categories/cat-long-harams.jpg" alt="Long Harams"><span>Long Harams</span></a><a class="pcat" href="#categories"><img src="./categories/cat-ad-stone.jpg" alt="AD Stone"><span>AD Stone</span></a><a class="pcat" href="#categories"><img src="./categories/cat-premium-sets.jpg" alt="Premium Sets"><span>Premium Sets</span></a><a class="pcat" href="#categories"><img src="./categories/cat-semi-bridal.jpg" alt="Semi Bridal"><span>Semi Bridal</span></a><a class="pcat" href="#categories"><img src="./categories/cat-one-gram.jpg" alt="1 Gram Gold"><span>1 Gram Gold</span></a><a class="pcat" href="#categories"><img src="./categories/cat-bangles.jpg" alt="Bangles"><span>Bangles</span></a><a class="pcat" href="#categories"><img src="./categories/cat-earrings.jpg" alt="Earrings"><span>Earrings</span></a><a class="pcat" href="#categories"><img src="./categories/cat-accessories.jpg" alt="Accessories"><span>Accessories</span></a><a class="pcat" href="#categories"><img src="./categories/cat-vaddanam.jpg" alt="Vaddanam"><span>Vaddanam</span></a><a class="pcat" href="#categories"><img src="./categories/cat-mangalsutra.jpg" alt="Mangalsutra"><span>Mangalsutra</span></a><a class="pcat" href="#categories"><img src="./categories/cat-earcuff-bugadis.jpg" alt="Earcuffs"><span>Earcuffs</span></a><a class="pcat" href="#categories"><img src="./categories/cat-combos.jpg" alt="Combos"><span>Combos</span></a><a class="pcat" href="#categories"><img src="./categories/cat-pendants.jpg" alt="Pendants"><span>Pendants</span></a></div>';return true}var n=0,iv=setInterval(function(){if(build()||++n>60)clearInterval(iv)},250)})();</script></body>
 </html>
