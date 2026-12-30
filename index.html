@@ -43,9 +43,28 @@
 #paras-orra-hero .arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.85);cursor:pointer;font-size:18px}
 #paras-orra-hero .prev{left:12px}#paras-orra-hero .next{right:12px}
 @media(max-width:767px){#paras-orra-hero .arrow{display:none}}
-</style></head>
+</style>
+<style>
+/* NOOR-NAV-ORRA-HERO-2026-12-30: Noor Maison floating dark pill nav copied, hero cropped to Orra size (desktop 1920x700, phone 768x890) */
+header{display:none!important}
+#paras-noor-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:999;width:min(1240px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;gap:18px;background:rgba(15,14,12,.94);border:1px solid rgba(242,239,233,.13);border-radius:999px;padding:6px 9px 6px 24px;box-shadow:0 18px 50px rgba(0,0,0,.28);font-family:'Plus Jakarta Sans',sans-serif}
+#paras-noor-nav .nb-brand{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;letter-spacing:.18em;color:#F2EFE9;text-decoration:none;white-space:nowrap}
+#paras-noor-nav .nb-links{display:flex;gap:30px}
+#paras-noor-nav .nb-links a{font-size:13px;font-weight:500;letter-spacing:.03em;color:rgba(242,239,233,.72);text-decoration:none;transition:color .3s}
+#paras-noor-nav .nb-links a:hover{color:#fff}
+#paras-noor-nav .nb-right{display:flex;align-items:center;gap:9px;flex-shrink:0}
+#paras-noor-nav .nb-search{width:39px;height:39px;border-radius:50%;border:1px solid rgba(242,239,233,.2);background:rgba(242,239,233,.07);color:#F2EFE9;display:flex;align-items:center;justify-content:center;text-decoration:none}
+#paras-noor-nav .nb-cta{background:#F2EFE9;color:#12110f;border-radius:999px;padding:11px 19px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-decoration:none;white-space:nowrap}
+@media(max-width:900px){#paras-noor-nav .nb-links{display:none}}
+@media(max-width:760px){#paras-noor-nav{top:10px;padding:6px 7px 6px 17px;gap:10px}#paras-noor-nav .nb-brand{font-size:15px;letter-spacing:.12em}#paras-noor-nav .nb-cta{padding:9px 14px;font-size:11.5px}#paras-noor-nav .nb-search{width:34px;height:34px}}
+#paras-orra-hero .slide{height:min(700px,36.46vw)}
+#paras-orra-hero picture,#paras-orra-hero img{width:100%;height:100%}
+#paras-orra-hero img{object-fit:cover;object-position:center 16%}
+@media(max-width:767px){#paras-orra-hero .slide{height:115.9vw;max-height:890px}#paras-orra-hero img{object-position:center 30%}#paras-cat-rail{padding-top:78px!important}}
+</style>
+</head>
   <body class="bg-[#FFFFFF] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#F7F5F2]">
-    <div id="root"></div>
+    <nav id="paras-noor-nav" aria-label="Main"><a class="nb-brand" href="#">PARAS NX</a><div class="nb-links"><a href="#categories">Categories</a><a href="#bridal">Bridal Sets</a><a href="#collection">Collection</a><a href="#arrivals">New Arrivals</a><a href="#concierge">Visit Store</a></div><div class="nb-right"><a class="nb-search" href="#collection" aria-label="Search collection"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a><a class="nb-cta" href="https://wa.me/919515232063" target="_blank" rel="noopener">Enquire</a></div></nav><div id="root"></div>
   <script>
 (function(){
 var titles=["Temple Harams","Jadau Chokers","Kemp Bangles","Vaddanams","Jhumkas"];
