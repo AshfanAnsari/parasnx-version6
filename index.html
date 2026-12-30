@@ -20,7 +20,7 @@
   <style>
 /* V6 Orra update: categories above hero, heading lines removed, Orra name style; 5-picture sideways hero */
 #categories{background:#fff!important;border-bottom:0!important}
-#categories>div{padding:14px 16px 10px!important;max-width:1400px}
+#categories>div{padding:92px 16px 10px!important;max-width:1400px}
 #categories>div>div:first-child{display:none!important}
 #categories div[class*="space-y"]{display:flex!important;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px}
 #categories div[class*="space-y"]::-webkit-scrollbar{display:none}
@@ -52,7 +52,7 @@ function build(){
  var cat=document.getElementById("categories");
  var hero=document.querySelector('section[aria-label="PARAS NX campaign hero"]');
  if(!cat||!hero||document.getElementById("paras-orra-hero"))return !!document.getElementById("paras-orra-hero");
- hero.parentNode.insertBefore(cat,hero);
+ hero.parentNode.insertBefore(cat,hero);var hd=document.querySelector("header");if(hd){hd.style.background="#fff";hd.style.color="#141414";hd.querySelectorAll("*").forEach(function(e){e.style.color="#141414"});}
  var sec=document.createElement("section");sec.id="paras-orra-hero";sec.setAttribute("aria-label","PARAS NX hero");
  var track=document.createElement("div");track.className="track";
  titles.forEach(function(t,i){
