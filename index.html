@@ -18,7 +18,7 @@
     <link rel="stylesheet" crossorigin href="./assets/index-DwZpQ7tL.css">
     
   <style>
-/* V6 Orra update: categories above hero PHONE ONLY, desktop original below hero; heading lines removed; 5-picture sideways hero */
+/* V6 Orra update: categories above hero PHONE ONLY, desktop original below hero; heading lines removed; 5-picture sideways hero; GEMINI-HERO-2026-12-30 */
 #categories{background:#fff!important;border-bottom:0!important}
 #categories>div{padding:28px 16px 10px!important;max-width:1400px}
 @media(max-width:767px){#categories>div{padding:92px 16px 10px!important}}
@@ -58,7 +58,7 @@ function build(){
  var track=document.createElement("div");track.className="track";
  titles.forEach(function(t,i){
    var s=document.createElement("div");s.className="slide";
-   s.innerHTML='<picture><source media="(max-width:767px)" srcset="./hero/hero-'+(i+1)+'-phone.jpg"><img src="./hero/hero-'+(i+1)+'-desktop.jpg" alt="PARAS NX '+t+'"></picture>';
+   s.innerHTML='<picture><source media="(max-width:767px)" srcset="./hero/gemini-'+(i+1)+'-phone.jpg"><img src="./hero/gemini-'+(i+1)+'-desktop.jpg" alt="PARAS NX '+t+'"></picture>';
    track.appendChild(s);
  });
  sec.appendChild(track);
